@@ -2,9 +2,11 @@
 import { useState } from "react";
 import "./App.css";
 
+const tasksList = ["FLutter development", "React development", "Node.js development", "Python development"];
+
 function App() {
   const [task, setTask] = useState("");
-  const [tasks, setTasks] = useState([]);
+  const [tasks, setTasks] = useState(tasksList);
   const [editIndex, setEditIndex] = useState(null);
 
   // Create and Update Task
